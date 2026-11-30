@@ -48,7 +48,7 @@ aresponses = "^2.1.6"
 
 [tool.poetry.group.examples.dependencies]
 authlib = "^1.6.10"
-httpx = "^0.28.1"
+httpx = ">=0.28.1,<0.30.0"
 python-dotenv = "^1.2.2"
 
 [tool.poetry.urls]
